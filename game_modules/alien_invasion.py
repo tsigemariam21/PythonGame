@@ -9,7 +9,7 @@ from ship import Ship
 from bullet import Bullet
 from alien import Alien
 
-class AlienInvasion:
+class AlienInvasion(object):
     """Overall class to manage game assets and behavior."""
     def __init__(self):
         """Initialize the game, and create game resources."""
