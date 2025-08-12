@@ -105,7 +105,6 @@ class AlienInvasion(object):
                 # Get rid of any remaining aliens and bullets.
                 self.aliens.empty()
                 self.bullets.empty()
- 
                 # Create a new fleet and center the ship.
                 self._create_fleet()
                 self.ship.center_ship()
@@ -136,7 +135,7 @@ class AlienInvasion(object):
         """Respond to bullet-alien collisions."""
         # Remove any bullets and aliens that have collided.
         collisions = pygame.sprite.groupcollide(self.bullets, self.aliens, True, True)
-           
+        
         if collisions:
             for aliens in collisions.values():
                 self.stats.score += self.settings.alien_points * len(aliens)
@@ -186,7 +185,7 @@ class AlienInvasion(object):
 
         # Create the full fleet of aliens.
         for row_number in range(number_rows):
- 
+
             # Create the first row of aliens.
             for alien_number in range(number_aliens_x):
                 self._create_alien(alien_number, row_number) 
@@ -225,15 +224,15 @@ class AlienInvasion(object):
             # Decrement ships_left, and update scoreboard.
             self.stats.ships_left -= 1
             self.sb.prep_ships()
- 
+
             # Get rid of any remaining aliens and bullets.
             self.aliens.empty()
             self.bullets.empty()
- 
+
             # Create a new fleet and center the ship.
             self._create_fleet()
             self.ship.center_ship()
- 
+
             # Pause.
             sleep(0.5) 
         else:
@@ -265,10 +264,10 @@ class AlienInvasion(object):
             # Draw the play button if the game is inactive.
             if not self.stats.game_active:
                     self.play_button.draw_button()     
-                 
+            
             # Make the most recently drawn screen visible.
             pygame.display.flip() 
-if __name__ == '__main__':
+if __name__ == "__main__":
 
     # Make a game instance, and run the game.
     ai = AlienInvasion()
