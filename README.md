@@ -1,0 +1,1 @@
+This project contains a simple Python game developed as part of practicing the fundamentals of game development using Python. The game and its code are inspired and structured based on the Python Crash Course book. The purpose of this project is to learn and organize the core concepts and coding patterns involved in Python game development.
